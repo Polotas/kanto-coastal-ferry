@@ -1,0 +1,8 @@
+{
+  "id": "kanto_coastal_ferry",
+  "name": "Kanto Coastal Ferry",
+  "version": "0.1.0",
+  "description": "Adds a coastal ferry service connecting Pallet Town, Cinnabar Island, and the beach near Fuchsia City.",
+  "entry": "main.lua",
+  "api": 2
+}
