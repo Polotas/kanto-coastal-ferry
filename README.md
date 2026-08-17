@@ -23,11 +23,3 @@ The mod introduces permanent sailor and boat objects, interactive dialogue, and 
 | Fuchsia coastal area | Cinnabar Island | In development / coordinate-dependent |
 
 The Fuchsia connection is intended to use the beach or coastal route near Fuchsia City rather than placing the ferry directly inside Fuchsia City.
-
-## Demonstration
-
-<!-- Replace the placeholder below with your uploaded GitHub video URL. -->
-
-[Watch the Kanto Coastal Ferry demonstration]([VIDEO_URL_HERE](https://drive.google.com/file/d/1Hw23alOU5SCLiO2LvJBBLDW5YVoQOvEq/view?usp=sharing))
-
-
