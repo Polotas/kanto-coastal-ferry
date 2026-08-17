@@ -28,6 +28,6 @@ The Fuchsia connection is intended to use the beach or coastal route near Fuchsi
 
 <!-- Replace the placeholder below with your uploaded GitHub video URL. -->
 
-[Watch the Kanto Coastal Ferry demonstration](VIDEO_URL_HERE)
+[Watch the Kanto Coastal Ferry demonstration]([VIDEO_URL_HERE](https://drive.google.com/file/d/1Hw23alOU5SCLiO2LvJBBLDW5YVoQOvEq/view?usp=sharing))
 
 
